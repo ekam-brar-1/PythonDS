@@ -30,3 +30,11 @@ for i in a:
         break
 else:
     print("it is valid")
+#checking for box
+for i in range(0,9,3):
+    for j in range(0,9,3):
+        if np.sum(s[i:i+3, j:j+3])!=45:
+            print("array is not valid")
+            break
+    else:
+        print ("array is valid")
