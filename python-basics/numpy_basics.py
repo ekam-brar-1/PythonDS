@@ -22,5 +22,11 @@ for i in a:
         break
 else:
     print("it is valid")
-
- 
+#cheking for columns
+b = np.sum(s,axis =0)
+for i in a:
+    if i != 45:
+        print("array is not valid")
+        break
+else:
+    print("it is valid")
