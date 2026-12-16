@@ -38,3 +38,21 @@ for i in range(0,9,3):
             break
     else:
         print ("array is valid")
+
+# Columns: [Age, Math Marks, Science Marks]
+data = np.array([
+    [18, 85, 78],   # Student 1
+    [19, 92, 88],   # Student 2
+    [17, 76, 95],   # Student 3
+    [18, 65, 70],   # Student 4
+    [20, 90, 85]    # Student 5
+])
+# get the shape
+print(data.shape)
+print(np.mean(data[:,0]))
+print(data[:,1 ])
+print(np.max(data[:,2]))
+#student scored more than 90 marks
+print(data[data[:,1]>90])
+#increase marks by 5
+data[:,1]+=5
